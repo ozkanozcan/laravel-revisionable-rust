@@ -12,7 +12,7 @@ Every changed column becomes one row in a `revisions` table with the old and new
 change. The same option names, table layout and formatter syntax as the PHP package, so PHP users feel at home. The
 core (what to store, limits, formatters, display names) works without the framework.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x) is in beta and its API may change before 1.0. All framework
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.2.x) is in beta and its API may change before 1.0. All framework
 > code lives in the `integration` module behind the `laravel` feature, so a framework change only touches that layer.
 
 ## Installation
